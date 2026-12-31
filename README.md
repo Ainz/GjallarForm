@@ -1,4 +1,4 @@
-# Gjallarform
+# GjallarForm
 
 <img src="assets/gjallarform-large.png" alt="Gjallarform logo" width="300" align="right">
 
